@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Navbar Animation - Reel Format</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <div class="controls">
+        <button class="control-btn" data-animation="cycle">Cycle</button>
+        <button class="control-btn active" data-animation="wave">Wave</button>
+        <button class="control-btn" data-animation="orbital">Orbital</button>
+        <button class="control-btn" data-animation="shuffle">Shuffle</button>
+    </div>
+
+    <div class="phone-frame">
+        <div class="particles-container"></div>
+        <div class="glitch-layer"></div>
+        
+        <div class="phone-screen">
+            <!-- Navbar Section -->
+            <div class="navbar-section">
+                <div class="navbar-bg-particles"></div>
+                <div class="concentric-circles-container">
+                    <div class="concentric-circle circle-1"></div>
+                    <div class="concentric-circle circle-2"></div>
+                    <div class="concentric-circle circle-3"></div>
+                    <div class="concentric-circle circle-4"></div>
+                    <div class="concentric-circle circle-5"></div>
+                </div>
+                
+                <div class="branding">
+                    <span class="brand-label">codewith_Mike dev</span>
+                    <h1 class="title" id="typewriter-title">Modern Navbar</h1>
+                    <p class="subtitle">with Gsap animated</p>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="navbar">
+                    <ul class="nav-list">
+                        <li class="nav-item" data-text="Home">
+                            <a href="#" class="nav-link">Home</a>
+                            <div class="highlight-line"></div>
+                        </li>
+                        <li class="nav-item" data-text="Blogs">
+                            <a href="#" class="nav-link">Blogs</a>
+                            <div class="highlight-line"></div>
+                        </li>
+                        <li class="nav-item" data-text="Services">
+                            <a href="#" class="nav-link">Services</a>
+                            <div class="highlight-line"></div>
+                        </li>
+                        <li class="nav-item" data-text="Contact">
+                            <a href="#" class="nav-link">Contact</a>
+                            <div class="highlight-line"></div>
+                        </li>
+                        <li class="nav-item active" data-text="About">
+                            <a href="#" class="nav-link">About</a>
+                            <div class="highlight-line"></div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+            <!-- Code Display Section -->
+            <div class="code-section">
+                <div class="code-window">
+                    <div class="code-header">
+                        <span class="code-lang">HTML</span>
+                        <span class="code-size">&lt;CSS&gt;</span>
+                    </div>
+                    <pre class="code-content">
+<span class="code-tag">&lt;nav&gt;</span>
+  <span class="code-tag">&lt;ul&gt;</span>
+    <span class="code-tag">&lt;li</span> <span class="code-attr">data-url</span><span>=</span><span class="code-string">"home"</span><span class="code-tag">&gt;</span>
+    <span class="code-tag">&lt;li</span> <span class="code-attr">data-menu</span><span>=</span><span class="code-string">"about"</span><span class="code-tag">&gt;</span>
+    <span class="code-tag">&lt;li</span> <span class="code-attr">data-id</span><span>=</span><span class="code-string">"2"</span><span class="code-tag">&gt;</span>
+  <span class="code-tag">&lt;/ul&gt;</span>
+<span class="code-tag">&lt;/nav&gt;</span>
+                    </pre>
+                </div>
+
+                <div class="code-window code-window-2">
+                    <div class="code-header">
+                        <span class="code-lang">JAVASCRIPT</span>
+                        <span class="code-size">{...}</span>
+                    </div>
+                    <pre class="code-content">
+<span class="code-var">const</span> <span class="code-name">gsapAnimation</span> <span class="code-op">=</span> {
+  <span class="code-attr">duration</span>: <span class="code-num">0.6</span>,
+  <span class="code-attr">ease</span>: <span class="code-string">"power3.out"</span>,
+  <span class="code-attr">stagger</span>: <span class="code-num">0.1</span>
+}
+                    </pre>
+                </div>
+            </div>
+
+            <!-- Loading Indicator -->
+            <div class="loading-dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+
+            <!-- Contact Section -->
+            <div class="contact-section">
+                <p class="contact-text">Contact me</p>
+                <a href="tel:+237695617038" class="contact-phone">+237 695617038</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
